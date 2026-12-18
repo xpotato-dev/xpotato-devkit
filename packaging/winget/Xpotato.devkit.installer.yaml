@@ -9,7 +9,7 @@ Commands:
   - devkit
 Installers:
   - Architecture: x64
-    InstallerUrl: https://github.com/Xpotato1024/xpotato-devkit/releases/download/v0.1.6/devkit-installer-v0.1.6-x86_64-pc-windows-msvc.exe
+    InstallerUrl: https://github.com/xpotato-dev/xpotato-devkit/releases/download/v0.1.6/devkit-installer-v0.1.6-x86_64-pc-windows-msvc.exe
     InstallerSha256: 3a5d9f7ac7b5100e1cb7ca585df7dd0289220517b08a2477c5c3f9b37038ad78
     InstallerLocale: en-US
     InstallerSwitches:
