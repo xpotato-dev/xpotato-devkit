@@ -2,7 +2,7 @@
 
 [English](README.md) | [日本語](README.ja.md)
 
-[![Rust Workflow](https://github.com/Xpotato1024/xpotato-devkit/actions/workflows/ci.yml/badge.svg)](https://github.com/Xpotato1024/xpotato-devkit/actions/workflows/ci.yml)
+[![Rust Workflow](https://github.com/xpotato-dev/xpotato-devkit/actions/workflows/ci.yml/badge.svg)](https://github.com/xpotato-dev/xpotato-devkit/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 `devkit` is a repo-agnostic CLI for deterministic AI-assisted development workflows.
@@ -116,7 +116,7 @@ Human-readable terminal output may use ANSI color where supported. `--brief` and
 If you have a Rust toolchain, installing from source is the fastest path to the latest CLI:
 
 ```bash
-cargo install --git https://github.com/Xpotato1024/xpotato-devkit --branch main devkit-cli
+cargo install --git https://github.com/xpotato-dev/xpotato-devkit --branch main devkit-cli
 ```
 
 If you already have a local checkout:
@@ -133,7 +133,7 @@ cargo install --path rust/crates/devkit-cli --force
 
 ### 2. Download Release Assets
 
-If you do not have a Rust environment, use the published assets from [GitHub Releases](https://github.com/Xpotato1024/xpotato-devkit/releases):
+If you do not have a Rust environment, use the published assets from [GitHub Releases](https://github.com/xpotato-dev/xpotato-devkit/releases):
 
 - Windows: `devkit-installer-<tag>-x86_64-pc-windows-msvc.exe` or the zip asset
 - Linux / macOS: `devkit-<tag>-<target>.tar.gz`

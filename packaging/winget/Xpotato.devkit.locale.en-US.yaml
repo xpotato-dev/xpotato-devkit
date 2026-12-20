@@ -8,7 +8,7 @@ PublisherUrl: https://github.com/Xpotato1024
 PackageName: devkit
 Moniker: devkit
 License: MIT
-LicenseUrl: https://github.com/Xpotato1024/xpotato-devkit/blob/main/LICENSE
+LicenseUrl: https://github.com/xpotato-dev/xpotato-devkit/blob/main/LICENSE
 ShortDescription: Repo-agnostic CLI for deterministic AI-assisted development workflows.
 Description: >
   devkit provides deterministic helper commands for diff summarization, block extraction,

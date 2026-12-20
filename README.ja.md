@@ -2,7 +2,7 @@
 
 [English](README.md) | [日本語](README.ja.md)
 
-[![Rust Workflow](https://github.com/Xpotato1024/xpotato-devkit/actions/workflows/ci.yml/badge.svg)](https://github.com/Xpotato1024/xpotato-devkit/actions/workflows/ci.yml)
+[![Rust Workflow](https://github.com/xpotato-dev/xpotato-devkit/actions/workflows/ci.yml/badge.svg)](https://github.com/xpotato-dev/xpotato-devkit/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 xpotato-devkit は、AI支援開発のための repo-agnostic な CLI ツールキットです。
@@ -113,7 +113,7 @@ Human-readable terminal output may use ANSI color on compatible terminals.
 Rust 開発環境がある場合、リポジトリから直接ビルド・インストールするのが最も最新です。
 
 ```bash
-cargo install --git https://github.com/Xpotato1024/xpotato-devkit --branch main devkit-cli
+cargo install --git https://github.com/xpotato-dev/xpotato-devkit --branch main devkit-cli
 ```
 
 ローカルクローン済みの場合は `cargo install --path rust/crates/devkit-cli` を使います。
@@ -128,7 +128,7 @@ Windows では `where devkit` の先頭に出るパスが実際に実行され�
 
 ### 2. バイナリのダウンロード (GitHub Releases)
 
-Rust 環境がない場合は、[GitHub Releases](https://github.com/Xpotato1024/xpotato-devkit/releases) から各 OS 向けの配布物を取得してください。
+Rust 環境がない場合は、[GitHub Releases](https://github.com/xpotato-dev/xpotato-devkit/releases) から各 OS 向けの配布物を取得してください。
 
 - Windows: `devkit-installer-<tag>-x86_64-pc-windows-msvc.exe` または zip asset
 - Linux / macOS: `devkit-<tag>-<target>.tar.gz`

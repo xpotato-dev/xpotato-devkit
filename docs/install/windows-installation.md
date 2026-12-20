@@ -4,7 +4,7 @@ Windows releases ship a native installer and a zip archive that contains the sam
 
 ## Recommended asset
 
-Prefer the standalone installer asset from the [Releases page](https://github.com/Xpotato1024/xpotato-devkit/releases):
+Prefer the standalone installer asset from the [Releases page](https://github.com/xpotato-dev/xpotato-devkit/releases):
 
 - `devkit-installer-<tag>-x86_64-pc-windows-msvc.exe`
 
